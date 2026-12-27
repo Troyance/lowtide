@@ -143,7 +143,9 @@ Run the same paste-in command from step 2 again. It replaces the game files and 
 - **Mac:** `~/Library/Application Support/escape-the-vape/save.json`
 - **Windows:** `%APPDATA%\escape-the-vape\data\save.json`. Paste that into File Explorer's address bar to go there.
 
-Copy that file somewhere to back it up. Delete it to start completely fresh.
+Copy that file somewhere to back it up.
+
+**Starting the story over:** **Settings → Story → start over**, then press **y**. It keeps a copy of your old story next to your save (`save.json.story-backup`), and your vape-free clock and arcade progress stay. To wipe *everything*, delete the save file.
 
 ## uninstalling
 
